@@ -1,0 +1,13 @@
+{
+  "name": "bookymark",
+  "dockerComposeFile": "../compose.yml",
+  "service": "bookymark",
+  "workspaceFolder": "/app",
+  "forwardPorts": [
+    8000
+  ],
+  "remoteUser": "root",
+  "features": {
+    "./features/dev-tools": {}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dev-tools",
+  "name": "Dev Tools",
+  "description": "Dev Tools",
+  "version": "0.0.1",
+  "install": {
+    "script": "./install.sh"
+  }
+}
