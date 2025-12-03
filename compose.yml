@@ -1,0 +1,8 @@
+---
+services:
+  bookymark:
+    build:
+      context: .
+    container_name: bookymark
+    ports:
+      - "8000:8000"
